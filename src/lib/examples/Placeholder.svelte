@@ -1,7 +1,7 @@
 <script lang="ts">
     import { vi } from "vitest";
     import { createForm } from "felte";
-    import { reporter } from "#lib/reporter.ts";
+    import { reporter } from "#lib/reporter.js";
     import ValidationMessage from "#lib/ValidationMessage.svelte";
     import { fromAction } from "svelte/attachments";
 

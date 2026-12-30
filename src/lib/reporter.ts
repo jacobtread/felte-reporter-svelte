@@ -1,6 +1,6 @@
 import type { CurrentForm, Obj } from "@felte/common";
 import type { ExtenderHandler, Extender } from "@felte/common";
-import { errorStores, warningStores } from "./stores";
+import { errorStores, warningStores } from "./stores.js";
 import { createId } from "@felte/common";
 
 export type ReporterOptions = {

@@ -4,7 +4,7 @@
 
     import { onMount, tick } from "svelte";
     import { _get, getPath } from "@felte/common";
-    import { errorStores, warningStores } from "./stores";
+    import { errorStores, warningStores } from "./stores.js";
 
     type ErrorValue = FieldValue | FieldValue[] | null;
 
