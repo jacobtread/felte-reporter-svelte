@@ -1,2 +1,2 @@
-export * from "./reporter.ts";
-export { default as ValidationMessage } from "./ValidationMessage.svelte";
+export * from "#lib/reporter.ts";
+export { default as ValidationMessage } from "#lib/ValidationMessage.svelte";
