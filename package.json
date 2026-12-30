@@ -1,0 +1,80 @@
+{
+    "name": "@jacobtread/felte-reporter-svelte",
+    "version": "0.1.0",
+    "description": "An error reporter for Felte using a Svelte component",
+    "keywords": [
+        "svelte",
+        "forms",
+        "validation",
+        "felte"
+    ],
+    "files": [
+        "dist",
+        "!dist/**/*.test.*",
+        "!dist/**/*.spec.*"
+    ],
+    "type": "module",
+    "types": "./dist/index.d.ts",
+    "svelte": "./dist/index.js",
+    "imports": {
+        "#lib": "./src/lib/index.js",
+        "#lib/*": "./src/lib/*"
+    },
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "svelte": "./dist/index.js"
+        }
+    },
+    "license": "MIT",
+    "author": {
+        "name": "Jacobtread",
+        "url": "https://jacobtread.com"
+    },
+    "repository": "github:jacobtread/felte-reporter-svelte",
+    "homepage": "https://github.com/jacobtread/felte-reporter-svelte",
+    "publishConfig": {
+        "access": "public"
+    },
+    "scripts": {
+        "dev": "vite dev",
+        "build": "vite build && pnpm run prepack",
+        "preview": "vite preview",
+        "prepare": "svelte-kit sync || echo ''",
+        "prepack": "svelte-kit sync && svelte-package && publint",
+        "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+        "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch"
+    },
+    "dependencies": {
+        "@felte/common": "^1.1.9"
+    },
+    "devDependencies": {
+        "@sveltejs/adapter-auto": "^8.0.1",
+        "@sveltejs/kit": "^3.7.0",
+        "@sveltejs/package": "^3.0.3",
+        "@sveltejs/vite-plugin-svelte": "^7.4.0",
+        "felte": "^1.3.0",
+        "publint": "^0.3.25",
+        "svelte": "^5.63.0",
+        "svelte-check": "^4.8.2",
+        "typescript": "^6.0.3",
+        "vite": "^8.4.6",
+        "vitest": "^5.1.2"
+    },
+    "peerDependencies": {
+        "svelte": "^5.0.0"
+    },
+    "devEngines": {
+        "packageManager": {
+            "name": "pnpm",
+            "version": "^12.31.0",
+            "onFail": "download"
+        },
+        "runtime": {
+            "name": "node",
+            "version": "^24.24.0",
+            "onFail": "download"
+        }
+    },
+    "packageManager": "pnpm@12.31.0"
+}
