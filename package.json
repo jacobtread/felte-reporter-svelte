@@ -1,6 +1,6 @@
 {
     "name": "@jacobtread/felte-reporter-svelte",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "description": "An error reporter for Felte using a Svelte component",
     "keywords": [
         "svelte",
